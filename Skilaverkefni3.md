@@ -1,4 +1,4 @@
-# Skilaverkefni 3
+# bullets fóru ekki áfram, þær bara duttu niður og rulluðu
 
 # [Skriftur](https://github.com/larusarmann/Unity-Leikjaforritun/tree/main/Skilaverkefni/Skilaverkefni3/Assets/Scripts)
 
